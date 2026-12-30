@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>XILUAN生日快乐啊，永远18岁少女！</title>
+<style>
+  :root{--navy:#0e1b33;--gold:#c9a45c;--paper:#fbf9f5;--ink:#27303f}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);line-height:1.9;
+    font-family:"PingFang SC","Microsoft YaHei",sans-serif}
+  h1,h2,h3,.brand{font-family:"Songti SC","STSong","SimSun",serif;line-height:1.35}
+  nav{position:sticky;top:0;z-index:2;display:flex;flex-wrap:wrap;justify-content:space-between;
+    padding:.9rem 6vw;background:var(--navy);border-bottom:1px solid var(--gold)}
+  nav a{color:#fff;text-decoration:none;margin-right:1.4rem}
+  .brand{color:var(--gold);font-size:1.3rem;letter-spacing:.2em}
+  header{min-height:85vh;display:flex;flex-direction:column;justify-content:center;padding:4rem 8vw;
+    color:#fff;background:radial-gradient(circle at 80% 30%,#2a4170,var(--navy) 65%)}
+  h1{font-size:clamp(2.8rem,8vw,5.5rem);margin:0 0 1rem}
+  header p{font-size:1.3rem;color:#e8d9b5;margin:0 0 2.5rem}
+  .btn{align-self:flex-start;border:1px solid var(--gold);color:var(--gold);padding:.8rem 2.4rem;text-decoration:none}
+  .btn:hover{background:var(--gold);color:var(--navy)}
+  section{padding:5rem 8vw;max-width:76rem;margin:auto}
+  h2{font-size:2.2rem;margin:0 0 2.5rem;color:var(--navy)}
+  h2::after{content:"";display:block;width:3.5rem;height:3px;background:var(--gold);margin-top:.8rem}
+  .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:3rem}
+  .cols div{border-top:1px solid var(--gold);padding-top:1rem}
+  h3{font-size:1.4rem;margin:0}
+  img{width:100%;aspect-ratio:4/5;object-fit:cover;box-shadow:18px 18px 0 var(--gold)}
+  dl{display:grid;grid-template-columns:7rem 1fr;gap:1.5rem;margin:0}
+  dt{color:#8a6a24;font-weight:bold}
+  dd{margin:0}
+  footer{background:var(--navy);color:#e8d9b5;text-align:center;padding:4rem 1.5rem}
+</style>
+</head>
+<body>
+<nav>
+  <span class="brand">XILUAN</span>
+  <span><a href="#about">关于XILUAN</a><a href="#core">核心优势</a><a href="#story">成长历程</a><a href="#wish">生日祝福</a></span>
+</nav>
+<header>
+  <h1>萌萌生日快乐啊</h1>
+  <p>永远18岁少女！</p>
+  <a class="btn" href="#about">了解寿星</a>
+</header>
+<section id="about" class="cols">
+  <article>
+    <h2>关于XILUAN</h2>
+    <p>本年度最值得庆祝的人。长期从事可爱事业，以笑容感染身边每一个人，年龄稳定保持在18岁。</p>
+  </article>
+  <!-- 照片命名为 photo.jpg，和本文件放在一起 -->
+  <figure><img src="photo.jpg" alt="XILUAN的照片" onerror="this.parentNode.remove()"></figure>
+</section>
+<section id="core">
+  <h2>核心优势</h2>
+  <div class="cols">
+    <div><h3>颜值在线</h3><p>素颜能打，盛装惊艳，拍照从不挑角度。</p></div>
+    <div><h3>快乐供应</h3><p>全天候输出好心情，是朋友们的开心果。</p></div>
+    <div><h3>少女心态</h3><p>热爱生活，好奇一切，岁月拿她没办法。</p></div>
+  </div>
+</section>
+<section id="story">
+  <h2>成长历程</h2>
+  <dl>
+    <dt>出生那天</dt><dd>世界上多了一个可爱的人。</dd>
+    <dt>18岁</dt><dd>决定从此不再长大。</dd>
+    <dt>今天</dt><dd>又一个18岁生日，隆重庆祝。</dd>
+    <dt>往后</dt><dd>好运常在，心想事成。</dd>
+  </dl>
+</section>
+<footer id="wish">
+  <h3>愿你眼里有光，笑里有糖</h3>
+  <p>年年有今日，岁岁都开心。XILUAN，生日快乐！</p>
+</footer>
+</body>
+</html>
